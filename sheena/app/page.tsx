@@ -150,7 +150,6 @@ export default function Home() {
 
      <ContactForm />
 
-      <ContactForm />
 
       <footer>
         © 2026 Student Dev Collective. Built with passion and teamwork.
